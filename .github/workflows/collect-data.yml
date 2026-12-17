@@ -1,1 +1,15 @@
+name: Kelantan WaterWatch Data Collection
 
+on:
+  workflow_dispatch:
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Check repository
+        run: echo "Kelantan WaterWatch workflow is ready."
